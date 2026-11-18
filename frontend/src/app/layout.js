@@ -9,7 +9,7 @@ import Footer from "@/components/layout/footer";
 import FloatingActionButtons from "@/components/layout/floating-action-buttons";
 import { PageTransitionProvider } from "@/components/common/page-transition/PageTransitionProvider";
 import { SmoothScrollProvider } from "@/components/common/smooth-scroll/SmoothScrollProvider";
-import { GoogleTagManager } from '@next/third-parties/google'
+import { GoogleTagManager } from "@next/third-parties/google";
 
 export async function generateMetadata() {
   const layoutData = await getLayoutData();
@@ -81,7 +81,7 @@ export default async function RootLayout({ children }) {
 
   return (
     <html lang="en" className={fontVariables} suppressHydrationWarning>
-      <GoogleTagManager gtmId="G-KGGBCEZSHV" />
+      <GoogleTagManager gtmId="GTM-W4H7HFBC" />
       <body className={cn("flex min-h-screen flex-col antialiased")}>
         <SmoothScrollProvider>
           <Providers>
